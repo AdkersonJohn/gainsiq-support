@@ -39,15 +39,16 @@
 </head>
 <body>
 <h1>GainsIQ — Privacy Policy</h1>
-<p>Effective date: December 18, 2026</p>
-<p>GainsIQ is a workout, food and run tracking app that runs on your device. It does not
-collect, store, transmit, sell, or share any personal data or usage data. Specifically:</p>
+<p>Effective date: December 31, 2026</p>
+<p>GainsIQ is a workout, food and run tracking app that runs on your device. What you log is
+stored only on your device. One optional, paid feature, photo calories, sends a photo off your
+device when you ask for an estimate. The <a href="#photo-calories">Photo calories</a> section below
+says what is sent and what is kept. Nothing is sold or used for advertising.</p>
 <ul>
   <li>No account or sign-in exists.</li>
   <li>No analytics, advertising, or tracking SDKs are included.</li>
-  <li>GainsIQ never sends your data off your device. Your workouts, exercises, templates, schedule,
-      runs, food log, weight, body details, and goals are stored only on your device.</li>
-  <li>No third parties receive your workout, food, run, or health data, or any personal information.</li>
+  <li>Your workouts, exercises, templates, schedule, runs, food log, weight, body details, and goals
+      are stored only on your device and are never sent to us.</li>
   <li>If you back up your phone with iCloud, Google or a computer, that backup includes your GainsIQ data,
       except runs read from Apple Health or Health Connect, which are left out.</li>
   <li>Deleting the app deletes your data from your device.</li>
@@ -71,6 +72,34 @@ notifications on your device.</p>
   <li>This is optional. You can refuse and type runs in yourself, or turn access off at any time
       in Health Connect's settings.</li>
 </ul>
+<h2 id="photo-calories">Photo calories (optional, paid)</h2>
+<p>Photo calories is part of the GainsIQ Plus membership. GainsIQ asks your permission before the
+first photo. When you tap Estimate, the app sends this over an encrypted connection to our server,
+which runs on Google Cloud:</p>
+<ul>
+  <li>the photo, made smaller, with its location and camera details removed</li>
+  <li>your note, if you typed one</li>
+  <li>the App Store's or Google Play's proof that you are a member</li>
+</ul>
+<p>Our server passes only the photo and the note to an AI model (Claude, made by Anthropic) that
+Google runs on Google Cloud. Google handles them for us and does not use them to train AI.</p>
+<p>The app also sends the proof of membership on its own when a membership is bought, renewed or
+restored, so our server can check it with the store. Apple or Google takes the payment. We never
+see your card.</p>
+<p>What we keep:</p>
+<ul>
+  <li>We do not keep your photo, your note or the estimate. The estimate is saved only on your
+      device, and only if you tap Add.</li>
+  <li>A scrambled code made from your purchase, with how many photos you used that day, for up to
+      four days. It keeps each membership to its daily limit.</li>
+  <li>The same scrambled code in our server's activity log, for 30 days, with the time, whether the
+      phone is an iPhone or an Android phone, and whether the request worked.</li>
+  <li>On Android, if Google replaces your purchase with a newer one, the scrambled code of the old
+      one for about 90 days, so it cannot be used again.</li>
+  <li>Google Cloud's own log of each request to our server, for 30 days. It holds your device's IP
+      address and standard request details. We use it only to keep the server working and safe.</li>
+</ul>
+<p>None of this is tied to your name or email, which the app never asks for.</p>
 <h2>Exercise demo photos</h2>
 <p>Some exercise demonstration photos are downloaded from the
 <a href="https://www.jsdelivr.com/">jsDelivr</a> content delivery network (cdn.jsdelivr.net)
@@ -80,8 +109,8 @@ jsDelivr see your device's IP address and standard request details, as described
 No workout data or personal information is included in these requests.</p>
 <p>Exercise data and photos come from
 <a href="https://github.com/yuhonas/free-exercise-db">free-exercise-db</a> (public domain).</p>
-<p>Because no data is collected, there is nothing to access, correct, or delete.
-If you have questions, contact
+<p>What you log is on your device, where you can change or delete it. The records listed under
+Photo calories delete themselves on the schedule given there. If you have questions, contact
 <a href="mailto:john.adkerson.software@gmail.com">john.adkerson.software@gmail.com</a>.</p>
 </body>
 </html>
